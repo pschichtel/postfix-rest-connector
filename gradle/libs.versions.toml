@@ -1,6 +1,6 @@
 [versions]
 kotlin = "2.5.0"
-tinyJib = "0.5.0"
+tinyJib = "0.6.0"
 detekt = "1.23.8"
 shadow = "9.6.1"
 ktor = "3.6.3"
